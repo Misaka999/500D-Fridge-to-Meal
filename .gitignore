@@ -1,0 +1,25 @@
+# Credentials and local environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Generated files
+__pycache__/
+.history/
+.vscode/
+*.py[cod]
+.DS_Store
+results/
+
+# Large external data and local retrieval indexes
+/data/*.csv
+/data/*.zip
+/data/*.sqlite*
+/data/*.building
+/data/*review.jsonl*
+/data/render_recipe_manifest.json
+/data/.recipe-download-*
+/data/.recipe-manifest-*
+
